@@ -1,0 +1,886 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>虫族np总受繁衍系统_虫族文明设定解析_虫族世界观资料库</title>
+<meta name="description" content="虫族np总受繁衍系统主题资料站，收录虫族文明设定、繁衍系统机制、世界观年表与创作参考，系统梳理题材脉络与设定要点。">
+<meta name="keywords" content="虫族np总受繁衍系统,虫族设定,繁衍系统,虫族世界观,虫族文明">
+<meta name="author" content="虫巢铭文档案">
+<link rel="canonical" href="https://example.com/">
+<meta property="og:title" content="虫族np总受繁衍系统_虫族文明设定解析_虫族世界观资料库">
+<meta property="og:description" content="虫族np总受繁衍系统主题资料站，收录虫族文明设定、繁衍系统机制、世界观年表与创作参考。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "虫巢铭文档案",
+  "alternateName": "虫族np总受繁衍系统资料库",
+  "url": "https://example.com/",
+  "description": "虫族np总受繁衍系统主题资料站，收录虫族文明设定、繁衍系统机制、世界观年表与创作参考。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "虫巢铭文档案",
+    "url": "https://example.com/"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2563a8;
+  --brand-dark:#16395f;
+  --brand-soft:#e3edf8;
+  --accent:#d9822b;
+  --accent-soft:#fdf1e3;
+  --ink:#1e2733;
+  --ink-soft:#4c5a6c;
+  --line:#d5dee9;
+  --bg:#f5f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(22,57,95,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;font-size:16px;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{text-decoration:underline;}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{
+  outline:3px solid var(--accent);outline-offset:2px;
+}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.15rem;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.65rem 1.1rem;z-index:200;}
+.skip:focus{left:.5rem;top:.5rem;}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  padding:.7rem 0;min-height:64px;
+}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.55rem;flex:0 0 auto;
+}
+.logo:focus{text-decoration:none;}
+.logo-mark{
+  width:34px;height:34px;flex:0 0 34px;border-radius:50%;
+  background:conic-gradient(from 40deg,var(--brand),var(--accent),var(--brand));
+  position:relative;
+}
+.logo-mark::after{
+  content:"";position:absolute;inset:8px;border-radius:50%;background:#fff;
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand-soft);border:1px solid var(--line);color:var(--brand-dark);
+  border-radius:10px;padding:.45rem .8rem;font-size:.92rem;font-weight:600;cursor:pointer;
+}
+.nav-toggle:hover{background:#d3e3f4;}
+.site-nav{margin-left:auto;}
+.site-nav ul{
+  display:flex;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;
+  justify-content:flex-end;
+}
+.site-nav a{
+  display:block;padding:.42rem .72rem;border-radius:9px;
+  color:var(--ink-soft);font-size:.95rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none;}
+
+/* ---------- hero ---------- */
+.hero{
+  background:linear-gradient(135deg,#16395f 0%,#2563a8 55%,#2f7cc4 100%);
+  color:#f2f7fd;position:relative;overflow:hidden;
+}
+.hero::before{
+  content:"";position:absolute;inset:-30% -10% auto auto;width:52vw;height:52vw;
+  background:radial-gradient(circle at 30% 30%,rgba(217,130,43,.35),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center;
+  padding:3.2rem 0 3.6rem;position:relative;
+}
+.kicker{
+  display:inline-block;font-size:.82rem;letter-spacing:.16em;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+  padding:.25rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.65rem,3.4vw,2.75rem);line-height:1.3;margin:0 0 1rem;
+  font-weight:800;letter-spacing:.01em;
+}
+.hero p{color:#d8e6f5;margin:0 0 1.5rem;font-size:1rem;max-width:34em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;}
+.btn{
+  display:inline-block;padding:.68rem 1.35rem;border-radius:11px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#3a1f04;box-shadow:0 6px 18px rgba(0,0,0,.18);}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none;}
+.hero-figure{
+  border-radius:18px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.3);
+  border:1px solid rgba(255,255,255,.22);
+}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+
+/* ---------- stats ---------- */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1px;
+  background:var(--line);border-radius:var(--radius);overflow:hidden;
+  margin:-1.8rem auto 0;position:relative;z-index:5;box-shadow:var(--shadow);
+}
+.stat{background:var(--card);padding:1.1rem .9rem;text-align:center;}
+.stat b{display:block;font-size:1.45rem;color:var(--brand);line-height:1.3;}
+.stat span{font-size:.82rem;color:var(--ink-soft);}
+
+/* ---------- sections ---------- */
+section{padding:3.2rem 0;}
+.section-head{max-width:44em;margin-bottom:1.9rem;}
+.section-head h2{
+  font-size:clamp(1.35rem,2.3vw,1.85rem);margin:0 0 .55rem;color:var(--brand-dark);line-height:1.35;
+}
+.section-head p{margin:0;color:var(--ink-soft);}
+.eyebrow{
+  font-size:.78rem;letter-spacing:.18em;color:var(--accent);font-weight:800;text-transform:uppercase;
+  display:block;margin-bottom:.45rem;
+}
+.alt{background:#eaf1f8;}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:start;}
+.figbox{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);}
+.figbox img{width:100%;aspect-ratio:16/11;object-fit:cover;}
+.figcap{font-size:.8rem;color:var(--ink-soft);padding:.6rem .9rem;background:var(--card);border-top:1px solid var(--line);}
+.about-text p{margin:0 0 1rem;}
+.pill-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.1rem;}
+.pill{background:var(--brand-soft);color:var(--brand-dark);border-radius:999px;padding:.28rem .85rem;font-size:.83rem;font-weight:600;}
+
+/* filter + cards */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:var(--card);
+  border:1px solid var(--line);border-radius:11px;padding:.4rem .7rem;flex:1 1 240px;max-width:360px;
+}
+.search-box input{border:0;outline:none;font-size:.94rem;width:100%;background:transparent;color:var(--ink);}
+.search-box:focus-within{border-color:var(--brand);box-shadow:0 0 0 3px rgba(37,99,168,.15);}
+.tag-btn{
+  background:var(--card);border:1px solid var(--line);color:var(--ink-soft);
+  border-radius:999px;padding:.32rem .9rem;font-size:.85rem;font-weight:600;cursor:pointer;
+  transition:all .18s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.tag-btn.active,.tag-btn[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);}
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 32px rgba(22,57,95,.16);border-color:#b9cde5;}
+.card-img{position:relative;overflow:hidden;background:#dfe8f2;}
+.card-img img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .35s;}
+.card:hover .card-img img{transform:scale(1.05);}
+.card-badge{
+  position:absolute;top:.65rem;left:.65rem;background:rgba(22,57,95,.85);color:#fff;
+  font-size:.74rem;font-weight:700;padding:.18rem .6rem;border-radius:999px;letter-spacing:.04em;
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-body h3{margin:0;font-size:1.05rem;line-height:1.5;color:var(--brand-dark);}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-soft);line-height:1.75;}
+.card-foot{
+  margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);
+  display:flex;align-items:center;gap:.6rem;font-size:.82rem;color:var(--ink-soft);
+}
+.like-btn,.fav-btn{
+  background:transparent;border:1px solid var(--line);border-radius:999px;
+  padding:.22rem .68rem;font-size:.8rem;cursor:pointer;color:var(--ink-soft);
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .18s;font-weight:600;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent);}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#a05e12;}
+.fav-btn{margin-left:auto;}
+.fav-btn:hover{border-color:var(--brand);color:var(--brand);}
+.fav-btn.faved{background:var(--brand);border-color:var(--brand);color:#fff;}
+.empty-note{
+  grid-column:1/-1;background:var(--card);border:1px dashed var(--line);border-radius:var(--radius);
+  padding:1.6rem;text-align:center;color:var(--ink-soft);font-size:.94rem;
+}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative;}
+.timeline::before{
+  content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--brand),var(--accent));
+}
+.timeline li{position:relative;padding:0 0 1.5rem 2.3rem;}
+.timeline li::before{
+  content:"";position:absolute;left:1px;top:.55rem;width:18px;height:18px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline li:nth-child(even)::before{border-color:var(--accent);}
+.timeline h3{margin:0 0 .25rem;font-size:1.02rem;color:var(--brand-dark);}
+.timeline .era{font-size:.78rem;font-weight:800;color:var(--accent);letter-spacing:.08em;}
+.timeline p{margin:.35rem 0 0;font-size:.92rem;color:var(--ink-soft);}
+
+/* faq */
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden;
+}
+.faq-item summary{
+  cursor:pointer;padding:.95rem 1.1rem;font-weight:700;color:var(--brand-dark);
+  list-style:none;display:flex;align-items:center;gap:.7rem;font-size:.98rem;
+}
+.faq-item summary::-webkit-details-marker{display:none;}
+.faq-item summary::before{
+  content:"+";flex:0 0 22px;height:22px;border-radius:6px;background:var(--brand-soft);
+  color:var(--brand);display:grid;place-items:center;font-weight:800;font-size:1rem;line-height:1;
+}
+.faq-item[open] summary::before{content:"−";background:var(--brand);color:#fff;}
+.faq-item[open] summary{border-bottom:1px solid var(--line);}
+.faq-body{padding:1rem 1.1rem 1.15rem;font-size:.93rem;color:var(--ink-soft);}
+.faq-body p{margin:0 0 .7rem;}
+.faq-body p:last-child{margin-bottom:0;}
+
+/* quote/comment area */
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;}
+.quote{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);
+  border-radius:12px;padding:1.05rem 1.1rem;font-size:.93rem;color:var(--ink-soft);
+}
+.quote b{display:block;color:var(--brand-dark);font-size:.9rem;margin-bottom:.35rem;}
+
+/* join / cta */
+.cta{
+  background:linear-gradient(135deg,#16395f,#2a6fb5);color:#eef5fc;border-radius:18px;
+  padding:2.2rem 1.8rem;display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+  box-shadow:var(--shadow);
+}
+.cta h2{margin:0 0 .6rem;font-size:clamp(1.25rem,2.2vw,1.7rem);}
+.cta p{margin:0;color:#cfe0f2;font-size:.95rem;}
+.cta-form{display:flex;flex-wrap:wrap;gap:.6rem;}
+.cta-form input{
+  flex:1 1 160px;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.12);
+  border-radius:10px;padding:.6rem .85rem;color:#fff;font-size:.92rem;outline:none;
+}
+.cta-form input::placeholder{color:#c3d6ea;}
+.cta-form input:focus{border-color:#fff;background:rgba(255,255,255,.2);}
+.form-msg{font-size:.85rem;margin-top:.55rem;color:#ffe2bd;min-height:1.2em;}
+
+/* footer */
+.site-footer{background:#12283f;color:#b8cbe0;padding:2.6rem 0 1.4rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .7rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;}
+.site-footer li{margin-bottom:.42rem;font-size:.9rem;}
+.site-footer a{color:#b8cbe0;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.15);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;color:#94adc6;
+}
+
+/* toast + backtop */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#16395f;color:#fff;padding:.65rem 1.15rem;border-radius:11px;font-size:.9rem;
+  box-shadow:0 10px 26px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:all .28s;z-index:300;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.backtop{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;z-index:150;
+  box-shadow:0 8px 20px rgba(22,57,95,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.backtop.show{opacity:1;pointer-events:auto;}
+.backtop:hover{transform:translateY(-3px);background:var(--brand-dark);}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;padding:2.4rem 0 2.8rem;}
+  .hero-figure{order:-1;}
+  .about-grid{grid-template-columns:1fr;}
+  .card-grid{grid-template-columns:repeat(2,1fr);}
+  .quotes{grid-template-columns:repeat(2,1fr);}
+  .cta{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  html{font-size:15px;}
+  .nav-toggle{display:block;}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 26px rgba(22,57,95,.14);display:none;padding:.5rem .9rem 1rem;
+  }
+  .site-nav.open{display:block;}
+  .site-nav ul{flex-direction:column;gap:.15rem;justify-content:flex-start;}
+  .site-nav a{padding:.7rem .8rem;border-radius:8px;}
+  .stats{grid-template-columns:repeat(2,1fr);margin-top:0;}
+  .card-grid{grid-template-columns:1fr;}
+  .quotes{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  section{padding:2.4rem 0;}
+}
+@media (max-width:420px){
+  .stat b{font-size:1.2rem;}
+  .hero-actions .btn{width:100%;text-align:center;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true"></span>
+      虫巢铭文档案
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">设定概况</a></li>
+        <li><a href="#modules">核心模块</a></li>
+        <li><a href="#timeline">纪元年表</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#voices">读者笔记</a></li>
+        <li><a href="#join">资料共建</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <span id="top"></span>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">虫族世界观 · 设定档案</span>
+        <h1 id="hero-title">虫族np总受繁衍系统：从军衔到族群的完整设定脉络</h1>
+        <p>虫族np总受繁衍系统是一套围绕昆虫化文明展开的世界观构架。它把族群等级、信息素序列、繁衍许可与军政体系拧成一体，让每一次接触都带着制度重量。这里整理其核心机制、纪元变迁与创作要点，供研究者与创作者查阅。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#modules">浏览核心模块</a>
+          <a class="btn btn-ghost" href="#timeline">查看纪元年表</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1444927714506-8492d94b4e3d?auto=format&fit=crop&w=900&q=70" alt="深色金属质感的虫巢结构特写，呼应虫族np总受繁衍系统的族群设定" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+    <div class="wrap">
+      <div class="stats" role="list">
+        <div class="stat" role="listitem"><b>12</b><span>已收录设定模块</span></div>
+        <div class="stat" role="listitem"><b>7</b><span>纪元节点条目</span></div>
+        <div class="stat" role="listitem"><b>2600+</b><span>设定参考条目</span></div>
+        <div class="stat" role="listitem"><b>2026</b><span>资料更新年份</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Overview</span>
+        <h2 id="about-title">什么是虫族np总受繁衍系统</h2>
+        <p>它不是简单的种族描写，而是一套关于秩序、资源与生命延续的制度性想象。理解这套系统，也就理解了虫族np总受繁衍系统里所有角色行为背后的驱动力。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>虫族np总受繁衍系统以“虫巢—虫群—虫族”三层结构为基础：虫巢是资源与信息的集散地，虫群承担生产与战斗职能，虫族则是这一体系中最具个体意识的存在。系统通过等级、气味与触角信号，把离散个体编织成高效运转的整体，也正因此，个体间的每一次靠近都被赋予了明确含义。</p>
+          <p>在设定逻辑上，繁衍系统并非单纯的生命机制，而与军衔、战功、领地分配层层绑定。族群中的每一级都拥有不同的接触权限与配额，这使虫族np总受繁衍系统既带有生物学的质感，也具备制度化的冷峻。许多作品正是围绕这套权限体系展开冲突：有人服从，有人博弈，有人在规则的缝隙里寻找自由。</p>
+          <p>系统的另一层关键在于“共鸣”，即虫族np总受繁衍系统内部通过信息素达成的双向确认。共鸣一旦成立，双方的权限会短暂互换，这在战场上被视为极高风险的行为，也因此成为叙事张力的重要来源。档案中大量条目都在讨论共鸣的边界、时长与后果。</p>
+          <p>值得注意的是，这套系统在各地域的演化并不一致：北境虫巢偏向军事化编制，南屿虫群则保留更多古老仪式。差异本身就是内容来源，也为角色的迁徙、对立与合作提供了合理动因。</p>
+          <div class="pill-row">
+            <span class="pill">等级序列</span>
+            <span class="pill">信息素共鸣</span>
+            <span class="pill">繁衍配额</span>
+            <span class="pill">虫巢治理</span>
+            <span class="pill">军政一体化</span>
+          </div>
+        </div>
+        <figure class="figbox">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="薄雾笼罩的林地与巢穴入口，用于说明虫族np总受繁衍系统的地域差异设定" loading="lazy" width="800" height="550">
+          <figcaption class="figcap">图：不同地域虫巢的外形差异，是虫族np总受繁衍系统演化分支的直接体现。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="modules" class="alt" aria-labelledby="modules-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Modules</span>
+        <h2 id="modules-title">核心模块与机制拆解</h2>
+        <p>每个模块都是虫族np总受繁衍系统的一根支柱。可用下方标签筛选，或直接输入关键词检索模块标题与摘要。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <label class="skip" for="moduleSearch">搜索设定模块</label>
+          <input id="moduleSearch" type="search" placeholder="搜索模块，例如：气味、配额、共鸣" autocomplete="off">
+        </div>
+        <button class="tag-btn active" data-tag="all" aria-pressed="true">全部</button>
+        <button class="tag-btn" data-tag="制度" aria-pressed="false">制度</button>
+        <button class="tag-btn" data-tag="生理" aria-pressed="false">生理</button>
+        <button class="tag-btn" data-tag="叙事" aria-pressed="false">叙事</button>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-tag="制度" data-key="等级序列 军衔 权限 虫巢">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1508739773434-c26b3d09e071?auto=format&fit=crop&w=700&q=70" alt="阶梯式排列的金属结构，象征虫族np总受繁衍系统中的等级序列" loading="lazy" width="700" height="438">
+            <span class="card-badge">制度</span>
+          </div>
+          <div class="card-body">
+            <h3>等级序列与接触权限</h3>
+            <p>族群以触角长度、甲壳纹路与气味浓度划分等级。等级决定作息、配给乃至接触权限，是虫族np总受繁衍系统中最刚性的部分。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false"><span class="ico">♥</span><span class="num">128</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="生理" data-key="信息素 共鸣 气味 触角">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=700&q=70" alt="半透明网状结构的光影，表现虫族np总受繁衍系统的信息素共鸣现象" loading="lazy" width="700" height="438">
+            <span class="card-badge">生理</span>
+          </div>
+          <div class="card-body">
+            <h3>信息素与双向共鸣</h3>
+            <p>共鸣是系统的隐性语言。气味浓度、触角角度与振翅频率共同构成一次完整确认，共鸣失败会导致短暂失序。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false"><span class="ico">♥</span><span class="num">96</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="制度" data-key="繁衍配额 生产 调度 虫巢治理">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1504198458649-3128b932f49e?auto=format&fit=crop&w=700&q=70" alt="整齐排列的巢室网格，对应虫族np总受繁衍系统的繁衍配额制度" loading="lazy" width="700" height="438">
+            <span class="card-badge">制度</span>
+          </div>
+          <div class="card-body">
+            <h3>繁衍配额与调度表</h3>
+            <p>配额由虫巢议会按季分配，与战功和领地收益挂钩，是虫族np总受繁衍系统里最受争议、也最常引发博弈的条款。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false"><span class="ico">♥</span><span class="num">74</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="生理" data-key="蜕变 甲壳 生命周期">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=700&q=70" alt="树干裂开的纹理，类比虫族np总受繁衍系统中的蜕变期甲壳更换" loading="lazy" width="700" height="438">
+            <span class="card-badge">生理</span>
+          </div>
+          <div class="card-body">
+            <h3>蜕变期与生命周期</h3>
+            <p>蜕变期内个体极其脆弱，权限自动降级，族群会临时接管其职责。这一设定常被用于制造时间压力与情感张力。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false"><span class="ico">♥</span><span class="num">112</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="叙事" data-key="冲突 剧情 关系 张力">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1516117172878-fd2c41f4a759?auto=format&fit=crop&w=700&q=70" alt="夜间灯火与暗色建筑，象征虫族np总受繁衍系统中制度与个体的冲突" loading="lazy" width="700" height="438">
+            <span class="card-badge">叙事</span>
+          </div>
+          <div class="card-body">
+            <h3>制度冲突与关系张力</h3>
+            <p>系统提供规则，也让越界成为可能。越界者的身份、动机与代价，正是虫族np总受繁衍系统最富层级的叙事资源。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false"><span class="ico">♥</span><span class="num">143</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="叙事" data-key="地域 派系 联盟 南北">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1465101162946-4377e57745c3?auto=format&fit=crop&w=700&q=70" alt="星点密布的夜空与山脉轮廓，对应虫族np总受繁衍系统南北派系的地域分裂" loading="lazy" width="700" height="438">
+            <span class="card-badge">叙事</span>
+          </div>
+          <div class="card-body">
+            <h3>南北派系与联盟变迁</h3>
+            <p>北境重军制，南屿守古礼，两派在繁衍配额分配上的分歧持续百年，最终催生出跨巢群联盟与若干次分裂。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false"><span class="ico">♥</span><span class="num">87</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="empty-note" id="emptyNote" hidden>没有匹配的模块。试试「共鸣」「配额」或切换标签。</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline" aria-labelledby="timeline-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Timeline</span>
+        <h2 id="timeline-title">纪元年表与制度变迁</h2>
+        <p>从族群初立到配额改革，虫族np总受繁衍系统经历了七个主要节点。年表能帮助梳理设定之间的因果顺序。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="era">EB-1042 · 初立</span>
+          <h3>巢群合流</h3>
+          <p>第一批虫巢完成气味互通，初步确立以触角长度为准的等级序列，繁衍由母巢统一调度，配额制度雏形出现。</p>
+        </li>
+        <li>
+          <span class="era">EB-0988 · 扩张</span>
+          <h3>军制与配给绑定</h3>
+          <p>战功开始折抵配额，军衔与繁衍权限正式挂钩，虫族np总受繁衍系统由此从生命机制转为军政机制。</p>
+        </li>
+        <li>
+          <span class="era">EB-0805 · 分歧</span>
+          <h3>南屿古礼之争</h3>
+          <p>南屿虫群主张保留仪式化的共鸣流程，拒绝纯数值化的配额表，南北两派分歧公开化，通婚与迁徙受阻。</p>
+        </li>
+        <li>
+          <span class="era">EB-0570 · 变革</span>
+          <h3>共鸣法修订</h3>
+          <p>议会承认一次共鸣可跨越两级权限，是为数不多向个体让步的条款，也为大量越界叙事提供了合法依据。</p>
+        </li>
+        <li>
+          <span class="era">EB-0316 · 危机</span>
+          <h3>蜕变大断层</h3>
+          <p>连续三季蜕变失败导致种群锐减，配额体系被迫上调并引入外部巢群交换机制，族群关系因此重构。</p>
+        </li>
+        <li>
+          <span class="era">EB-0120 · 联合</span>
+          <h3>九巢联合协议</h3>
+          <p>九个主要虫巢签署联合协议，统一气味登记与配额换算，虫族np总受繁衍系统进入标准化阶段。</p>
+        </li>
+        <li>
+          <span class="era">EB-0006 · 当下</span>
+          <h3>共约改革试行</h3>
+          <p>以双向确认为核心的新条款在部分虫巢试行，个体意愿首次被计入配额分配，旧制度与新政并行。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq" class="alt" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于这套设定的常见疑问</h2>
+        <p>以下问题来自创作与阅读讨论中最常出现的困惑，点击标题展开查看。</p>
+      </div>
+
+      <details class="faq-item">
+        <summary>虫族np总受繁衍系统为什么强调“制度感”而非单纯生物性？</summary>
+        <div class="faq-body">
+          <p>因为这套设定的魅力正在于把生物行为翻译成社会规则：等级、配额、权限、共鸣，每一项都能量化、能登记、也能被争辩。制度感让个体选择有后果，也让冲突不必依赖巧合。</p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>等级序列是否意味着个体完全没有自由？</summary>
+        <div class="faq-body">
+          <p>并非如此。系统中存在若干缓冲条款，例如共鸣可跨越两级权限、蜕变期由族群代管职责、战功折抵配额等。规则的缝隙正是叙事的入口，也是虫族np总受繁衍系统最常被讨论的部分。</p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>南北派系的差异主要体现在哪里？</summary>
+        <div class="faq-body">
+          <p>北境重军制，配额与战功强绑定，流程简洁；南屿重古礼，共鸣需完成仪式步骤，配额分配更为模糊。两种取向导致联盟关系时紧时松，也造就了迁徙与对峙两类常见情节。</p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>创作时如何避免设定变成单纯的说明文？</summary>
+        <div class="faq-body">
+          <p>建议把规则放到具体场景里：一次配额申请、一场失败的共鸣、一次蜕变期的托付。让角色在规则面前做出选择，读者自然会理解体系，不需要大段解释。</p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>档案中的年表可以直接引用吗？</summary>
+        <div class="faq-body">
+          <p>可以。年表条目按因果顺序排列，便于据此推演角色所处的时间位置。若需跨条目引用，建议同时标注纪元编号，避免时间线错位。</p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section id="voices" aria-labelledby="voices-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Notes</span>
+        <h2 id="voices-title">读者与创作者的笔记摘录</h2>
+        <p>围绕虫族np总受繁衍系统的讨论，往往落在规则与情感的交界处。以下笔记来自长期整理者的观察。</p>
+      </div>
+      <div class="quotes">
+        <blockquote class="quote">
+          <b>「配额表是冷的，人不是」</b>
+          <p>一位整理者提到，配额与战功的换算公式越精确，角色在其中做出的那些不合算的选择就越动人。数值越冷，温度越显。</p>
+        </blockquote>
+        <blockquote class="quote">
+          <b>「共鸣是唯一能谈平等的环节」</b>
+          <p>双向确认的设置让等级短暂的失效，这被许多读者视作整个系统里最温柔的漏洞，也是最易被移动的支点。</p>
+        </blockquote>
+        <blockquote class="quote">
+          <b>「蜕变期的托管条款值得展开」</b>
+          <p>职责转移带来的并非只有照顾，还有权力真空。多位创作者认为这是最容易被低估的制度细节，适合作为中段情节的推进器。</p>
+        </blockquote>
+        <blockquote class="quote">
+          <b>「南北差异不是对立，是语速」</b>
+          <p>有笔记将南北派系的区别比喻为语速：一个讲效率，一个讲分寸。以理解代替对抗，联盟的细节才立得住。</p>
+        </blockquote>
+        <blockquote class="quote">
+          <b>「年表是用来查证逻辑的」</b>
+          <p>参照纪元编号检查角色年龄与事件顺序，可以避免许多自相矛盾。整理者建议在动笔前先完成一张时间对照表。</p>
+        </blockquote>
+        <blockquote class="quote">
+          <b>「规则之外要留一点失灵」</b>
+          <p>气味会散、共鸣会偏、蜕变会早。偶尔的失灵让体系显得真实，也让角色的反应成为最可靠的叙事线索。</p>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <span class="eyebrow" style="color:#ffd9a8">Contribute</span>
+          <h2 id="join-title">资料共建与更新订阅</h2>
+          <p>档案每季更新一次。你可以留下常用邮箱，我们会推送新增设定条目、年表修订与讨论纪要；也欢迎提交你整理的虫族np总受繁衍系统观察笔记。</p>
+        </div>
+        <div>
+          <form class="cta-form" id="joinForm" novalidate>
+            <label class="skip" for="joinEmail">邮箱地址</label>
+            <input type="email" id="joinEmail" name="email" placeholder="你的邮箱地址" required>
+            <button class="btn btn-primary" type="submit">订阅更新</button>
+          </form>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+          <div class="hero-actions" style="margin-top:.4rem">
+            <button class="btn btn-ghost" type="button" id="copyLink">复制页面链接</button>
+            <button class="btn btn-ghost" type="button" id="shareBtn">分享给同好</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>虫巢铭文档案</h3>
+        <p style="font-size:.9rem;margin:0 0 .8rem;color:#a8c0d8">专注整理虫族np总受繁衍系统相关的世界观资料、年表与模块解析，所有内容以设定研究为目的，按季修订。</p>
+        <p style="font-size:.86rem;margin:0;color:#8fa9c2">最近更新：2026 年 12 月 3 日</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">设定概况</a></li>
+          <li><a href="#modules">核心模块</a></li>
+          <li><a href="#timeline">纪元年表</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关主题</h3>
+        <ul>
+          <li><a href="#modules">繁衍配额制度</a></li>
+          <li><a href="#timeline">南北派系分歧</a></li>
+          <li><a href="#voices">共鸣法整理笔记</a></li>
+          <li><a href="#join">资料共建入口</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 虫巢铭文档案 · 虫族np总受繁衍系统设定资料库</span>
+      <span>内容为设定研究整理，仅供创作参考</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="backtop" id="backtop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 搜索 + 标签筛选 ---------- */
+  var grid = document.getElementById('cardGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var emptyNote = document.getElementById('emptyNote');
+  var searchInput = document.getElementById('moduleSearch');
+  var tagButtons = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = (activeTag === 'all') || (card.getAttribute('data-tag') === activeTag);
+      var keyText = (card.getAttribute('data-key') + ' ' + card.textContent).toLowerCase();
+      var qOk = (!q) || keyText.indexOf(q) !== -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.hidden = visible !== 0;
+  }
+  searchInput.addEventListener('input', applyFilter);
+  tagButtons.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      activeTag = btn.getAttribute('data-tag');
+      tagButtons.forEach(function(b){
+        b.classList.remove('active');
+        b.setAttribute('aria-pressed','false');
+      });
+      btn.classList.add('active');
+      btn.setAttribute('aria-pressed','true');
+      applyFilter();
+    });
+  });
+
+  /* ---------- 点赞 & 收藏 ---------- */
+  cards.forEach(function(card){
+    var likeBtn = card.querySelector('.like-btn');
+    var numEl = likeBtn.querySelector('.num');
+    var base = parseInt(numEl.textContent, 10);
+    likeBtn.addEventListener('click', function(){
+      var liked = likeBtn.classList.toggle('liked');
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      numEl.textContent = liked ? base + 1 : base;
+      toast(liked ? '已点赞，感谢你的认可' : '已取消点赞');
+    });
+
+    var favBtn = card.querySelector('.fav-btn');
+    favBtn.addEventListener('click', function(){
+      var faved = favBtn.classList.toggle('faved');
+      favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+      favBtn.textContent = faved ? '已收藏' : '收藏';
+      toast(faved ? '已收藏该模块' : '已取消收藏');
+    });
+  });
+
+  /* ---------- 订阅表单 ---------- */
+  var joinForm = document.getElementById('joinForm');
+  var joinEmail = document.getElementById('joinEmail');
+  var formMsg = document.getElementById('formMsg');
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = joinEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+    if(!ok){
+      formMsg.textContent = '请填写有效的邮箱地址。';
+      formMsg.style.color = '#ffd0a8';
+      joinEmail.focus();
+      return;
+    }
+    formMsg.textContent = '订阅成功，下次更新将通知到 ' + v;
+    formMsg.style.color = '#ffe2bd';
+    joinEmail.value = '';
+    toast('订阅已确认');
+  });
+
+  /* ---------- 复制链接 / 分享 ---------- */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('页面链接已复制'); },
+        function(){ toast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); toast('页面链接已复制'); }
+      catch(err){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var shareData = {
+      title: document.title,
+      text: '虫族np总受繁衍系统设定资料站，含核心模块与纪元年表。',
+      url: window.location.href
+    };
+    if(navigator.share){
+      navigator.share(shareData).then(function(){ toast('已调起分享'); },
+        function(){ toast('分享已取消'); });
+    }else{
+      toast('可复制页面链接后分享给同好');
+    }
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var backtop = document.getElementById('backtop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ backtop.classList.add('show'); }
+    else{ backtop.classList.remove('show'); }
+  }, {passive:true});
+  backtop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
