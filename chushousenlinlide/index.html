@@ -1,0 +1,817 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>触手森林里的王子殿下刀文网_奇幻连载与同人书单_原创章节更新</title>
+<meta name="description" content="触手森林里的王子殿下刀文网是奇幻连载阅读站点，提供作品简介、章节更新、世界观解析、角色档案与书单推荐，支持移动端正版阅读。">
+<meta name="keywords" content="触手森林里的王子殿下刀文网,奇幻连载,章节更新,同人书单,世界观解析">
+<meta name="author" content="触手森林里的王子殿下刀文网">
+<meta property="og:title" content="触手森林里的王子殿下刀文网_奇幻连载与同人书单_原创章节更新">
+<meta property="og:description" content="触手森林里的王子殿下刀文网，专注奇幻连载、章节更新与角色档案，移动端流畅阅读。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.touchforest-prince.example/">
+<style>
+:root{
+  --ink:#16211f;
+  --ink-soft:#3d4f4b;
+  --paper:#f4f8f6;
+  --paper-2:#e7f0ed;
+  --card:#ffffff;
+  --brand:#14695c;
+  --brand-2:#1f8f7a;
+  --brand-light:#d8ede7;
+  --accent:#c2703a;
+  --accent-soft:#f6e3d5;
+  --line:#cfdedb;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(20,60,52,.10);
+  --shadow-lg:0 14px 40px rgba(20,60,52,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.85;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:.5rem;top:.5rem}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* ---------- header ---------- */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,246,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.12rem;font-weight:800;letter-spacing:.02em;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;flex:0 0 auto;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+  box-shadow:var(--shadow);
+}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;list-style:none;margin:0;padding:0;gap:.2rem;flex-wrap:wrap}
+nav.main a{
+  display:block;padding:.45rem .72rem;border-radius:9px;color:var(--ink-soft);
+  font-size:.93rem;font-weight:600;text-decoration:none;transition:.2s;
+}
+nav.main a:hover{background:var(--brand-light);color:var(--brand)}
+nav.main a.active{background:var(--brand);color:#fff}
+.tools{display:flex;align-items:center;gap:.5rem}
+.search{display:flex;align-items:center;gap:.3rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.18rem .3rem .18rem .7rem}
+.search input{border:0;background:transparent;font:inherit;font-size:.86rem;width:8.5rem;color:var(--ink);padding:.2rem 0}
+.search input:focus{outline:none}
+.search button{
+  border:0;cursor:pointer;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.3rem .75rem;font:inherit;font-size:.82rem;font-weight:700;transition:.2s;
+}
+.search button:hover{background:var(--brand-2)}
+.burger{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:42px;height:38px;cursor:pointer;padding:0;position:relative;
+}
+.burger span,.burger span::before,.burger span::after{
+  content:"";position:absolute;left:11px;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.25s;
+}
+.burger span{top:18px}
+.burger span::before{top:-6px;left:0}
+.burger span::after{top:6px;left:0}
+.burger[aria-expanded="true"] span{background:transparent}
+.burger[aria-expanded="true"] span::before{transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span::after{transform:translateY(-6px) rotate(-45deg)}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;color:#eaf5f2;overflow:hidden;
+  background:linear-gradient(160deg,#0d3d36 0%,#14695c 48%,#1f8f7a 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 18%,rgba(255,255,255,.18),transparent 46%),
+             radial-gradient(circle at 12% 86%,rgba(194,112,58,.28),transparent 52%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;padding:4.2rem 0 4.6rem}
+.hero h1{font-size:clamp(1.7rem,3.5vw,2.65rem);line-height:1.35;margin:0 0 1rem;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:#ffd9b8}
+.hero .lead{font-size:1.02rem;color:#d3eae4;margin:0 0 1.4rem;max-width:44ch}
+.pill{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:.24rem .8rem;font-size:.8rem;letter-spacing:.06em;margin-bottom:1rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:999px;padding:.66rem 1.35rem;
+  font-weight:700;font-size:.94rem;cursor:pointer;border:1px solid transparent;transition:.22s;text-decoration:none;
+}
+.btn-primary{background:#fff;color:#0d3d36}
+.btn-primary:hover{background:#ffd9b8;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none;transform:translateY(-2px)}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
+  border-radius:20px;padding:1.1rem;backdrop-filter:blur(6px);box-shadow:0 18px 44px rgba(0,0,0,.22);
+}
+.hero-card img{border-radius:14px;aspect-ratio:16/10;object-fit:cover}
+.hero-card figcaption{font-size:.86rem;color:#cbe5df;padding:.7rem .2rem .1rem}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1.1rem}
+.stats div{background:rgba(255,255,255,.12);border-radius:12px;padding:.6rem .5rem;text-align:center}
+.stats b{display:block;font-size:1.15rem;color:#ffd9b8}
+.stats span{font-size:.76rem;color:#cbe5df}
+
+/* ---------- sections ---------- */
+section{padding:3.4rem 0}
+section.alt{background:var(--paper-2)}
+.sec-head{max-width:70ch;margin-bottom:1.8rem}
+.sec-head .kicker{
+  display:inline-block;font-size:.76rem;font-weight:800;letter-spacing:.16em;
+  color:var(--brand-2);background:var(--brand-light);border-radius:999px;padding:.2rem .8rem;margin-bottom:.7rem;
+}
+h2{font-size:clamp(1.32rem,2.4vw,1.85rem);line-height:1.4;margin:0 0 .6rem;color:#0f2c27}
+h3{font-size:1.08rem;margin:0 0 .5rem;color:#0f2c27}
+.sec-head p{margin:0;color:var(--ink-soft)}
+
+/* overview grid */
+.grid{display:grid;gap:1.1rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:var(--brand-2)}
+.card p{margin:.4rem 0 0;color:var(--ink-soft);font-size:.94rem}
+.icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand);font-size:1.1rem;font-weight:800;margin-bottom:.7rem;
+}
+.icon.warm{background:var(--accent-soft);color:var(--accent)}
+
+/* filter bar */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.36rem .95rem;font:inherit;font-size:.86rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.hint{font-size:.85rem;color:var(--ink-soft);margin:0 0 1rem}
+
+/* books */
+.book{display:flex;flex-direction:column;overflow:hidden;padding:0}
+.book .thumb{aspect-ratio:16/9;width:100%;object-fit:cover;background:var(--brand-light)}
+.book .body{padding:1.15rem 1.2rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:.35rem;margin-bottom:.6rem}
+.tag{font-size:.72rem;font-weight:700;letter-spacing:.04em;background:var(--brand-light);color:var(--brand);border-radius:6px;padding:.14rem .5rem}
+.tag.warm{background:var(--accent-soft);color:#9c5526}
+.meta{font-size:.8rem;color:#6b807c;margin-bottom:.5rem}
+.book .excerpt{font-size:.92rem;color:var(--ink-soft);flex:1}
+.actions{display:flex;align-items:center;gap:.5rem;margin-top:1rem;flex-wrap:wrap}
+.act{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.32rem .8rem;font:inherit;font-size:.82rem;font-weight:700;cursor:pointer;transition:.2s;
+  display:inline-flex;align-items:center;gap:.32rem;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand);background:var(--brand-light)}
+.act.liked{background:#e8f6f0;border-color:var(--brand-2);color:var(--brand)}
+.act.saved{background:var(--accent-soft);border-color:var(--accent);color:#9c5526}
+.act[aria-pressed="true"]{box-shadow:inset 0 0 0 1px currentColor}
+.empty{display:none;padding:1.6rem;text-align:center;color:var(--ink-soft);border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* world / lore split */
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:start}
+.lore-list{list-style:none;margin:0;padding:0;display:grid;gap:.85rem}
+.lore-list li{background:#fff;border-left:4px solid var(--brand-2);border-radius:0 12px 12px 0;padding:.85rem 1rem;box-shadow:var(--shadow);font-size:.94rem;color:var(--ink-soft)}
+.lore-list strong{color:#0f2c27}
+.figure-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem;box-shadow:var(--shadow)}
+.figure-card img{border-radius:10px;aspect-ratio:4/3;object-fit:cover}
+.figure-card figcaption{font-size:.85rem;color:var(--ink-soft);margin-top:.7rem}
+
+/* roster */
+.roster{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.roster div{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem;transition:.2s}
+.roster div:hover{border-color:var(--brand-2);transform:translateY(-3px);box-shadow:var(--shadow)}
+.roster b{display:block;color:var(--brand);font-size:.95rem}
+.roster span{font-size:.84rem;color:var(--ink-soft)}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.95rem 1.1rem;transition:.2s}
+details[open]{border-color:var(--brand-2);box-shadow:var(--shadow)}
+summary{cursor:pointer;font-weight:700;color:#0f2c27;list-style:none;display:flex;justify-content:space-between;gap:1rem;font-size:.98rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--brand-2);font-weight:800;flex:0 0 auto}
+details[open] summary::after{content:"－"}
+details p{margin:.7rem 0 0;color:var(--ink-soft);font-size:.93rem}
+
+/* newsletter */
+.newsletter{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.form{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow)}
+.form label{display:block;font-size:.86rem;font-weight:700;margin-bottom:.35rem;color:var(--ink-soft)}
+.form input{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+  font:inherit;font-size:.93rem;color:var(--ink);background:var(--paper);transition:.2s;
+}
+.form input:focus{outline:none;border-color:var(--brand-2);background:#fff;box-shadow:0 0 0 3px var(--brand-light)}
+.form .msg{font-size:.86rem;margin:.6rem 0 0;min-height:1.3em;color:var(--brand)}
+.form .msg.err{color:#b4372b}
+
+/* footer */
+footer.site{background:#0f2c27;color:#c3dcd6;padding:2.8rem 0 1.4rem}
+footer.site a{color:#c3dcd6}
+footer.site a:hover{color:#ffd9b8}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.8rem}
+footer h3{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.88rem}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;font-size:.82rem;color:#8fb0a9;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast & modal & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#0f2c27;color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.88rem;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.28s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(9,28,25,.62);display:none;place-items:center;z-index:130;padding:1rem;
+}
+.modal.open{display:grid}
+.modal-box{
+  background:#fff;border-radius:18px;padding:1.6rem;width:min(560px,94vw);max-height:86vh;overflow:auto;
+  box-shadow:var(--shadow-lg);animation:pop .22s ease;
+}
+@keyframes pop{from{opacity:0;transform:translateY(12px) scale(.97)}to{opacity:1;transform:none}}
+.modal-box h3{font-size:1.15rem;margin-bottom:.6rem}
+.modal-box p{font-size:.94rem;color:var(--ink-soft)}
+.modal-close{margin-top:1.1rem}
+.totop{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.25s;z-index:110;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{background:var(--brand-2);transform:translateY(-3px)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:3.2rem 0 3.4rem}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .roster{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .newsletter{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .search input{width:7rem}
+}
+@media (max-width:768px){
+  .burger{display:block;order:3}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow-lg);display:none;padding:.6rem 1rem 1rem;
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.15rem}
+  nav.main a{padding:.6rem .7rem}
+  .tools{margin-left:auto}
+  .search input{width:6rem}
+  .g3,.g2,.g4{grid-template-columns:1fr}
+  .roster{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding:2.6rem 0}
+  .stats b{font-size:1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.touchforest-prince.example/#website",
+      "name":"触手森林里的王子殿下刀文网",
+      "url":"https://www.touchforest-prince.example/",
+      "inLanguage":"zh-CN",
+      "description":"触手森林里的王子殿下刀文网，奇幻连载阅读站，提供作品简介、章节更新、世界观解析与书单推荐。"
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.touchforest-prince.example/#org",
+      "name":"触手森林里的王子殿下刀文网",
+      "url":"https://www.touchforest-prince.example/"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"触手森林里的王子殿下刀文网的章节多久更新一次？","acceptedAnswer":{"@type":"Answer","text":"常规连载每周固定更新两至三章，节假日与剧情高潮节点会加更，连载区与书单页会同步标注最新更新日期。"}},
+        {"@type":"Question","name":"什么是刀文？","acceptedAnswer":{"@type":"Answer","text":"刀文指以情感冲击与转折推进为主的叙事风格，人物关系变化强烈、结尾常留余味，本站对刀文类作品的收录会额外标注节奏与走向提示。"}},
+        {"@type":"Question","name":"如何订阅新书与更新提醒？","acceptedAnswer":{"@type":"Answer","text":"在页尾留下电子邮箱即可加入更新提醒名单，新章上线、书单上新与角色档案补全时会收到一次汇总通知。"}}
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="触手森林里的王子殿下刀文网 首页">
+      <span class="mark" aria-hidden="true">触</span>
+      触手森林里的王子殿下刀文网
+    </a>
+
+    <nav class="main" id="nav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview" class="active">站点概览</a></li>
+        <li><a href="#works">作品书单</a></li>
+        <li><a href="#world">世界观与解析</a></li>
+        <li><a href="#roster">角色档案</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#subscribe">更新订阅</a></li>
+      </ul>
+    </nav>
+
+    <div class="tools">
+      <form class="search" role="search" onsubmit="return false" aria-label="站内作品搜索">
+        <label class="skip" for="q">搜索作品</label>
+        <input id="q" type="search" placeholder="搜索书名 / 标签" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </form>
+      <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="nav"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="pill">奇幻连载 · 长线书单 · 每章可读</span>
+        <h1>触手森林里的王子殿下刀文网<br>把<em>森林</em>写成一封写给读者的长信</h1>
+        <p class="lead">这里收录与「触手森林里的王子殿下」相关的奇幻连载、番外篇章、角色档案与阅读书单。我们坚持逐章校对、段落留白与情绪节奏控制，让刀文类的叙事冲击落在该落的地方，让森林的神秘感始终在场。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#works">进入作品书单</a>
+          <a class="btn btn-ghost" href="#world">读世界观解析</a>
+        </div>
+        <div class="stats">
+          <div><b>128+</b><span>已上线篇章</span></div>
+          <div><b>9</b><span>主题书单</span></div>
+          <div><b>3 次/周</b><span>常规更新节奏</span></div>
+        </div>
+      </div>
+
+      <figure class="hero-card" style="margin:0">
+        <img src="https://picsum.photos/seed/touchforest-hero/960/600" alt="薄雾弥漫的深绿森林，枝蔓缠绕的高大树冠间透出清晨光线，与触手森林里的王子殿下故事场景一致" width="960" height="600" loading="eager">
+        <figcaption>森林在清晨五点最像一座未醒的宫殿——这是《触手森林里的王子殿下》开篇反复出现的画面。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="overview">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">站点概览</span>
+        <h2>一个专注奇幻连载阅读的站点，为什么叫刀文网</h2>
+        <p>刀文二字不是标签噱头，而是对叙事强度的自觉。我们希望读者在点开一章之前，就知道这一页会带来怎样的情绪密度；也希望在合上一章之后，那些留在森林里的角色仍能被记住。触手森林里的王子殿下故事以王族、森林、契约与生长为核心意象，因此本站围绕这条主轴组织内容，章节、设定、人物小传彼此咬合，而不是零散堆放。</p>
+      </div>
+
+      <div class="grid g3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">章</div>
+          <h3>章节连载与校对</h3>
+          <p>每章发布前经过两轮人工校对，重点检查人名、地名、时间线与前文伏笔的呼应。章节更新后会同步刷新更新日期、章节顺序与上下一章入口，避免读者在长篇阅读中迷路。连载节奏固定为每周两到三章，剧情高潮节点会依据完成度加更。</p>
+        </article>
+        <article class="card">
+          <div class="icon warm" aria-hidden="true">析</div>
+          <h3>世界观解析与设定补全</h3>
+          <p>森林是有意志的，它会记住踏进来的人。解析栏目把森林层级、契约规则、王族血脉与季节轮转逐条拆开，配以场景插图与关键台词索引。读完后回头重读正文，很多看似随意的细节都能对应上，这也是本站设置解析栏目的原因。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">档</div>
+          <h3>角色档案与关系图</h3>
+          <p>王子殿下、守林人、藤蔓使者、宫廷医师等角色各有独立档案，记录出场章节、性格转折、关系变化与关键台词。角色档案会随剧情推进更新，看过之后再看关系图，能清楚察觉谁在靠近、谁在退场、谁始终没有说真话。</p>
+        </article>
+        <article class="card">
+          <div class="icon warm" aria-hidden="true">书</div>
+          <h3>主题书单与阅读顺序</h3>
+          <p>书单按阅读门槛与情绪强度分组：轻阅读、主线精读、番外补充、深夜向。新读者可以从轻阅读组进入，熟悉人物之后再走主线；老读者则可以直接挑番外与解析，补上主线里被刻意略过的部分。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">评</div>
+          <h3>读者短评与节奏提示</h3>
+          <p>每部作品下都有节奏提示与读者短评，标注该篇属于缓坡、急转还是余味型结局，方便读者按当下心情选择。提示只描述叙事倾向，不剧透关键情节，保留第一次阅读的完整感受。</p>
+        </article>
+        <article class="card">
+          <div class="icon warm" aria-hidden="true">读</div>
+          <h3>移动端阅读体验</h3>
+          <p>页面按移动端优先的思路构建，正文行距、字号与分段间距都为手机阅读调过。图片按容器自适应缩放，不会撑破屏幕；导航在窄屏自动收进菜单，搜索与标签筛选始终保持一次点击可达。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="works">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">作品书单</span>
+        <h2>触手森林里的王子殿下刀文网精选作品</h2>
+        <p>以下书单以触手森林里的王子殿下为主线，涵盖主线卷、番外卷与设定集。使用上方标签可以快速筛选，搜索框支持按书名与标签实时过滤；筛选结果会给出对应数量提示。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="作品标签筛选">
+        <button class="chip" data-tag="all" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="主线" aria-pressed="false">主线</button>
+        <button class="chip" data-tag="番外" aria-pressed="false">番外</button>
+        <button class="chip" data-tag="设定集" aria-pressed="false">设定集</button>
+        <button class="chip" data-tag="短篇" aria-pressed="false">短篇</button>
+      </div>
+      <p class="hint" id="countHint" aria-live="polite">当前显示 6 部作品。</p>
+
+      <div class="grid g3" id="bookGrid">
+
+        <article class="card book" data-tag="主线" data-title="触手森林里的王子殿下 第一卷 雾门之前">
+          <img class="thumb" src="https://picsum.photos/seed/forest-book1/720/405" alt="浓雾笼罩的森林入口，石门上缠绕绿色藤蔓，对应触手森林里的王子殿下第一卷雾门之前场景" width="720" height="405" loading="lazy">
+          <div class="body">
+            <div class="tags"><span class="tag">主线</span><span class="tag warm">缓坡</span></div>
+            <h3>第一卷 · 雾门之前</h3>
+            <p class="meta">已更新 42 章 · 最近更新 2026-11-28</p>
+            <p class="excerpt">王子殿下第一次越过雾门时只有十四岁。藤蔓在那一刻替他合上了门，也替他关上了回程。本卷讲述他如何在森林的边缘学会辨认水声与谎言，如何在守林人的沉默里读出第一个警告。</p>
+            <div class="actions">
+              <button class="act like" aria-pressed="false" data-base="128">赞 <b>128</b></button>
+              <button class="act save" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card book" data-tag="主线" data-title="触手森林里的王子殿下 第二卷 深枝回廊">
+          <img class="thumb" src="https://picsum.photos/seed/forest-book2/720/405" alt="高耸树冠之间形成回廊，光柱穿透叶片落在林间小径，对应触手森林里的王子殿下第二卷深枝回廊" width="720" height="405" loading="lazy">
+          <div class="body">
+            <div class="tags"><span class="tag">主线</span><span class="tag warm">急转</span></div>
+            <h3>第二卷 · 深枝回廊</h3>
+            <p class="meta">已更新 36 章 · 最近更新 2026-11-30</p>
+            <p class="excerpt">深枝回廊每七日改变一次走向，只有持契约的人能走直线。王族血脉在这里第一次显出代价：他听得懂森林说话，也听得懂森林在隐瞒什么。本卷节奏明显加快，关键转折出现在藤蔓使者的第二次登场。</p>
+            <div class="actions">
+              <button class="act like" aria-pressed="false" data-base="204">赞 <b>204</b></button>
+              <button class="act save" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card book" data-tag="番外" data-title="触手森林里的王子殿下 番外 守林人的十年">
+          <img class="thumb" src="https://picsum.photos/seed/forest-book3/720/405" alt="黄昏时分的林间木屋，屋檐下挂着干燥的草药束，对应触手森林里的王子殿下番外守林人的十年" width="720" height="405" loading="lazy">
+          <div class="body">
+            <div class="tags"><span class="tag">番外</span><span class="tag">余味</span></div>
+            <h3>番外 · 守林人的十年</h3>
+            <p class="meta">已更新 14 章 · 最近更新 2026-11-21</p>
+            <p class="excerpt">主线之前，森林已经有人住了很久。这篇番外以守林人视角记录他失约的那一年与之后九年的补写，许多主线里被轻描淡写的一句「我早就知道」在这里有了分量。</p>
+            <div class="actions">
+              <button class="act like" aria-pressed="false" data-base="96">赞 <b>96</b></button>
+              <button class="act save" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card book" data-tag="设定集" data-title="触手森林里的王子殿下 设定集 森林契约全书">
+          <img class="thumb" src="https://picsum.photos/seed/forest-book4/720/405" alt="摊开的古旧手抄本，页面上绘有藤蔓与符文图案，对应触手森林里的王子殿下设定集森林契约全书" width="720" height="405" loading="lazy">
+          <div class="body">
+            <div class="tags"><span class="tag">设定集</span><span class="tag warm">工具书</span></div>
+            <h3>设定集 · 森林契约全书</h3>
+            <p class="meta">已更新 22 条条目 · 最近更新 2026-11-19</p>
+            <p class="excerpt">把散落在正文里的契约条款、森林层级、季节轮转与禁忌行为整理成册，附术语索引与出场章节标注。想认真重读的读者建议配合本设定集翻查，很多伏笔在这里才能看清落点。</p>
+            <div class="actions">
+              <button class="act like" aria-pressed="false" data-base="73">赞 <b>73</b></button>
+              <button class="act save" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card book" data-tag="短篇" data-title="触手森林里的王子殿下 短篇 藤蔓的一百种语言">
+          <img class="thumb" src="https://picsum.photos/seed/forest-book5/720/405" alt="微距视角下的新绿藤蔓，叶脉清晰，背景虚化成森林绿，对应触手森林里的王子殿下短篇藤蔓的一百种语言" width="720" height="405" loading="lazy">
+          <div class="body">
+            <div class="tags"><span class="tag">短篇</span><span class="tag">余味</span></div>
+            <h3>短篇 · 藤蔓的一百种语言</h3>
+            <p class="meta">已完结 · 共 9 节 · 2026-11-12</p>
+            <p class="excerpt">藤蔓不会说话，但它会记住每一次触碰的力度与温度。九节短篇各取一种姿态：卷起、松开、试探、退让、护住、谎报、疼痛、认领、告别。读过主线再读这篇，会更容易明白森林为何始终站在那里。</p>
+            <div class="actions">
+              <button class="act like" aria-pressed="false" data-base="141">赞 <b>141</b></button>
+              <button class="act save" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card book" data-tag="主线 番外" data-title="触手森林里的王子殿下 合卷 夜行者的名册">
+          <img class="thumb" src="https://picsum.photos/seed/forest-book6/720/405" alt="夜晚的森林中出现点状荧光，一条小径通向远处发亮的树洞，对应触手森林里的王子殿下合卷夜行者的名册" width="720" height="405" loading="lazy">
+          <div class="body">
+            <div class="tags"><span class="tag">主线</span><span class="tag">番外</span><span class="tag warm">深夜向</span></div>
+            <h3>合卷 · 夜行者的名册</h3>
+            <p class="meta">已更新 28 节 · 最近更新 2026-11-25</p>
+            <p class="excerpt">把主线时间线与番外事件并置，名册按出场顺序列出所有在夜间进入森林的人。每条记录附一句他们离开时说的话，有的人再没说过话。这一卷适合已经读完两卷主线的读者，容易看哭。</p>
+            <div class="actions">
+              <button class="act like" aria-pressed="false" data-base="88">赞 <b>88</b></button>
+              <button class="act save" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty" id="emptyState">没有找到匹配的作品，试试其他关键词，或点击「全部」查看完整书单。</p>
+    </div>
+  </section>
+
+  <section id="world">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">世界观与解析</span>
+        <h2>森林不是背景，它是一位从不开口的主角</h2>
+        <p>触手森林里的王子殿下之所以能让读者反复回读，在于设定与情绪始终互相支撑。以下四条是理解这部作品的关键入口，读完再看角色档案，人物关系会更清楚。</p>
+      </div>
+
+      <div class="split">
+        <div>
+          <ul class="lore-list">
+            <li><strong>雾门的开合规则：</strong>雾门不认钥匙，只认「来过的人」。第二次踏入森林时，门的厚度会随记忆增加；记忆越重，门越窄。王子殿下在第二卷被困，正是因为他带来的记忆已经多到门无法容纳。</li>
+            <li><strong>藤蔓的契约机制：</strong>藤蔓不索取誓言，只记录行为。它卷住手腕时形成的压痕会在关键节点重现，成为故事里最安静的伏笔。守林人手腕上那道旧痕，横跨了番外与主线整整十年。</li>
+            <li><strong>季节轮转与叙事节奏：</strong>森林的四季不止是景色，它同时是叙事时钟。春生对应羁绊建立，夏盛对应冲突加速，秋收对应代价结算，冬寂对应离别与空白。每一卷的章节数都与季节长度形成呼应。</li>
+            <li><strong>王族血脉的代价：</strong>能听懂森林的人，也会被森林听见。血脉让王子殿下一路走得更顺，也让他的每一次动摇都被记录在案。理解这一点，才能读懂他为何在关键处选择沉默。</li>
+          </ul>
+        </div>
+        <figure class="figure-card" style="margin:0">
+          <img src="https://picsum.photos/seed/forest-world/760/570" alt="森林深处被藤蔓环绕的石砌遗迹，阳光从顶部缺口洒落，对应触手森林里的王子殿下世界观解析中的王族遗迹" width="760" height="570" loading="lazy">
+          <figcaption>王族遗迹只在秋季可见，藤蔓退让出的空地上，还留着三百年前的契约刻痕。设定集里对这一刻痕有完整的逐字释读。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="roster">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">角色档案</span>
+        <h2>记住这些人，森林才有温度</h2>
+        <p>以下档案记录角色在触手森林里的王子殿下系列中的身份、阶段与关系变化，随连载推进持续更新。点击作品区中对应篇章，可查看该角色的首次出场章节。</p>
+      </div>
+      <div class="roster">
+        <div>
+          <b>王子殿下</b>
+          <span>森林契约的继承人，能听懂森林的低语。前三卷的关键选择几乎都与「要不要说真话」有关，性格从压抑到坦白的过程是全作最重要的成长线。</span>
+        </div>
+        <div>
+          <b>守林人</b>
+          <span>住在雾门之内第十七年，替森林记录每一个进来的人。他的沉默不是冷漠，而是知道自己一旦开口就会说错，这份克制构成了全部番外的底色。</span>
+        </div>
+        <div>
+          <b>藤蔓使者</b>
+          <span>森林的意见出口，外形始终模糊。它说话极短，常只给出一句提示，但每次出现都意味着契约条款被临时改写，是第二卷节奏骤然加快的源头。</span>
+        </div>
+        <div>
+          <b>宫廷医师</b>
+          <span>唯一从王宫跟到森林的人。她不懂契约，却比谁都明白代价落在身体上是什么样子。她的笔记成为设定集里最直观的一手材料。</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问答</span>
+        <h2>关于阅读、更新与订阅</h2>
+        <p>以下问题来自读者来信中最高频的提问，整理成可折叠条目，点击标题即可展开。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>触手森林里的王子殿下刀文网的章节多久更新一次？</summary>
+          <p>常规连载每周固定更新两至三章，节假日与剧情高潮节点会依据完成度加更。每部作品的书单卡片上都标注了最近更新日期与已更新章数，你可以据此判断是否值得追更。</p>
+        </details>
+        <details>
+          <summary>什么是刀文？会不会影响阅读体验？</summary>
+          <p>刀文指以情感冲击与转折推进为主的叙事风格，人物关系变化强烈、结尾常留余味。本站收录的相关作品都会标注节奏与走向提示，例如缓坡、急转、余味、深夜向，方便你按当下心情选读。提示只描述叙事倾向，不涉及关键情节剧透。</p>
+        </details>
+        <details>
+          <summary>新读者应该从哪一部开始读？</summary>
+          <p>建议从第一卷《雾门之前》进入，先建立对森林与王子的基本印象；读完后若想了解主线之前的故事，可跳到番外《守林人的十年》；若已读完两卷主线，再读合卷《夜行者的名册》，情绪层次会更完整。</p>
+        </details>
+        <details>
+          <summary>设定集和正文冲突时以哪个为准？</summary>
+          <p>以最新正文为准。设定集随连载同步修订，若发现条目与正文不一致，欢迎通过页尾邮箱反馈，我们会在下一轮修订中标注变更说明并注明修订日期。</p>
+        </details>
+        <details>
+          <summary>如何订阅新书与更新提醒？</summary>
+          <p>在页尾填写电子邮箱即可加入更新提醒名单。新章上线、书单上新与角色档案补全时，我们会发送一次汇总通知，频率控制在每周不超过一封，可随时回复退订。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="subscribe">
+    <div class="wrap newsletter">
+      <div>
+        <span class="kicker" style="display:inline-block;font-size:.76rem;font-weight:800;letter-spacing:.16em;color:var(--brand-2);background:var(--brand-light);border-radius:999px;padding:.2rem .8rem;margin-bottom:.7rem">更新订阅</span>
+        <h2>把下一章的抵达时间，提前告诉你</h2>
+        <p style="color:var(--ink-soft)">订阅后，你会在新章上线、书单上新与角色档案补全时收到一封汇总邮件。我们更在意你在什么心情下读到哪一章，而不是把消息塞满你的收件箱，因此通知频率严格控制在每周一封以内。</p>
+        <p style="color:var(--ink-soft);font-size:.92rem">如果你只是想先逛逛，也可以直接从导航进入作品书单，用标签筛选找到感兴趣的那一卷。</p>
+      </div>
+      <form class="form" id="subForm" novalidate>
+        <label for="email">电子邮箱</label>
+        <input id="email" name="email" type="email" placeholder="name@example.com" autocomplete="email" required>
+        <label for="nick" style="margin-top:.9rem">称呼或笔名（选填）</label>
+        <input id="nick" name="nick" type="text" placeholder="例如：雾门边的读者" autocomplete="nickname">
+        <div style="margin-top:1.1rem">
+          <button class="btn btn-primary" type="submit" style="background:var(--brand);color:#fff;border:none;padding:.66rem 1.4rem;border-radius:999px;font:inherit;font-weight:700;cursor:pointer">提交订阅</button>
+        </div>
+        <p class="msg" id="subMsg" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>触手森林里的王子殿下刀文网</h3>
+        <p style="font-size:.88rem;color:#a9c8c1;margin:.4rem 0 0">本站专注奇幻连载阅读，以触手森林里的王子殿下系列为主线，提供章节更新、世界观解析、角色档案与主题书单。内容持续维护，欢迎读者来信交流。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#overview">站点概览</a></li>
+          <li><a href="#works">作品书单</a></li>
+          <li><a href="#world">世界观与解析</a></li>
+          <li><a href="#roster">角色档案</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>阅读帮助</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#subscribe">更新订阅</a></li>
+          <li><a href="#works">按标签筛选作品</a></li>
+          <li><a href="#world">设定集使用说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li>邮箱：hello@touchforest-prince.example</li>
+          <li>修订反馈：helpline@touchforest-prince.example</li>
+          <li>内容更新：每周一、三、五</li>
+          <li>最近维护：2026-12-03</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 触手森林里的王子殿下刀文网 · 奇幻连载与书单阅读</span>
+      <span>内容仅用于阅读体验展示，具体章节更新以站内公告为准。</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="totop" id="totop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('nav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.setAttribute('aria-label',open?'收起导航菜单':'展开导航菜单');
+  });
+
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){nav.classList.remove('open');burger.setAttribute('aria-expanded','false');}
+    });
+  });
+
+  var toast=document.getElementById('toast');
+  var timer;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(timer);timer=setTimeout(function(){toast.classList.remove('show');},1900);
+  }
+
+  // like / save
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.getAttribute('aria-pressed')==='true';
+      var base=parseInt(btn.dataset.base,10);
+      var num=btn.querySelector('b');
+      if(on){btn.setAttribute('aria-pressed','false');btn.classList.remove('liked');num.textContent=base;}
+      else{btn.setAttribute('aria-pressed','true');btn.classList.add('liked');num.textContent=base+1;showToast('已为这部作品点赞');}
+    });
+  });
+
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.getAttribute('aria-pressed')==='true';
+      if(on){btn.setAttribute('aria-pressed','false');btn.classList.remove('saved');btn.textContent='收藏';showToast('已取消收藏');}
+      else{btn.setAttribute('aria-pressed','true');btn.classList.add('saved');btn.textContent='已收藏';showToast('已加入个人收藏列表');}
+    });
+  });
+
+  // filters
+  var chips=document.querySelectorAll('.chip');
+  var books=document.querySelectorAll('#bookGrid .book');
+  var hint=document.getElementById('countHint');
+  var empty=document.getElementById('emptyState');
+  var input=document.getElementById('q');
+  var activeTag='all';
+
+  function apply(){
+    var kw=(input.value||'').trim().toLowerCase();
+    var n=0;
+    books.forEach(function(b){
+      var tagOk=activeTag==='all'||(b.dataset.tag||'').split(' ').indexOf(activeTag)>-1;
+      var text=(b.dataset.title+' '+b.dataset.tag).toLowerCase();
+      var kwOk=!kw||text.indexOf(kw)>-1;
+      var show=tagOk&&kwOk;
+      b.style.display=show?'':'none';
+      if(show)n++;
+    });
+    hint.textContent='当前显示 '+n+' 部作品。'+(kw?'（关键词：'+kw+'）':'');
+    empty.style.display=n===0?'block':'none';
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      c.setAttribute('aria-pressed','true');
+      activeTag=c.dataset.tag;
+      apply();
+    });
+  });
+
+  input.addEventListener('input',apply);
+  document.getElementById('searchBtn').addEventListener('click',function(){
+    apply();
+    var n=document.querySelectorAll('#bookGrid .book:not([style*="none"])').length;
+    showToast(n?(n+' 部作品匹配当前搜索'):'未找到匹配作品，请换个关键词');
+    document.getElementById('works').scrollIntoView({behavior:'smooth'});
+  });
+
+  // subscribe form
+  var subForm=document.getElementById('subForm');
+  var subMsg=document.getElementById('subMsg');
+  subForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=document.getElementById('email').value.trim();
+    var ok=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email);
+    if(!ok){
+      subMsg.textContent='请输入有效的电子邮箱地址，例如 name@example.com。';
+      subMsg.classList.add('err');
+      return;
+    }
+    subMsg.classList.remove('err');
+    subMsg.textContent='订阅成功！新章与书单更新会统一发送到 '+email+'，每周不超过一封。';
+    showToast('已加入更新提醒名单');
+    subForm.reset();
+  });
+
+  // back to top
+  var totop=document.getElementById('totop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){totop.classList.add('show');}else{totop.classList.remove('show');}
+  },{passive:true});
+  totop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+  // active nav highlight
+  var links=nav.querySelectorAll('a');
+  var secs=[].slice.call(document.querySelectorAll('main section[id]'));
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          links.forEach(function(a){
+            a.classList.toggle('active',a.getAttribute('href')==='#'+en.target.id);
+          });
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    secs.forEach(function(s){io.observe(s);});
+  }
+})();
+</script>
+</body>
+</html>
